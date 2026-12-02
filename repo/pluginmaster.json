@@ -2,18 +2,18 @@
   {
     "Author": "frigidgear",
     "Name": "VanaCoreXIV",
-    "Punchline": "Presets fixed, safer camera, theme, ReShade bridge",
-    "Description": "Dalamud control panel: safer camera, UI theme groups, working JSON presets (JsonObject), System Config, ReShade bridge.",
+    "Punchline": "FFXIV all-in-one control panel inspired by VanaCore",
+    "Description": "Dalamud control panel for FFXIV: FOV/zoom, UI scale and theme, SystemConfig graphics, JSON presets, in-plugin VFX path hide, native-first DoF. Optional Penumbra pack list and ReShade bridge.",
     "InternalName": "VanaCoreXIV",
-    "AssemblyVersion": "1.17.0.0",
+    "AssemblyVersion": "1.18.0.0",
     "RepoUrl": "https://github.com/frigidgear/VanaCoreXIV",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.17.0.0/VanaCoreXIV.zip",
-    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.17.0.0/VanaCoreXIV.zip",
-    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.17.0.0/VanaCoreXIV.zip",
-    "Tags": [ "ui", "graphics", "qol", "camera", "config" ]
+    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
+    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
+    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
+    "Tags": [ "ui", "graphics", "qol", "camera", "config", "vfx" ]
   }
 ]
