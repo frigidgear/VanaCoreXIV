@@ -11,9 +11,9 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
-    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
-    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.18.0.0/VanaCoreXIV.zip",
+    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/1.18.0.0/VanaCoreXIV.zip",
+    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/1.18.0.0/VanaCoreXIV.zip",
+    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/1.18.0.0/VanaCoreXIV.zip"
     "Tags": [ "ui", "graphics", "qol", "camera", "config", "vfx" ]
   }
 ]
