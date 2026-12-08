@@ -5,15 +5,15 @@
     "Punchline": "FFXIV all-in-one control panel inspired by VanaCore",
     "Description": "Dalamud control panel for FFXIV: FOV/zoom, UI scale and theme, SystemConfig graphics, JSON presets, in-plugin VFX path hide, native-first DoF. Optional Penumbra pack list and ReShade bridge.",
     "InternalName": "VanaCoreXIV",
-    "AssemblyVersion": "1.19.0.0",
+    "AssemblyVersion": "1.20.0.0",
     "RepoUrl": "https://github.com/frigidgear/VanaCoreXIV",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.19.0.0/VanaCoreXIV.zip",
-    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.19.0.0/VanaCoreXIV.zip",
-    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.19.0.0/VanaCoreXIV.zip",
+    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.20.0.0/VanaCoreXIV.zip",
+    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.20.0.0/VanaCoreXIV.zip",
+    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.20.0.0/VanaCoreXIV.zip",
     "Tags": [ "ui", "graphics", "qol", "camera", "config", "vfx" ]
   }
 ]
