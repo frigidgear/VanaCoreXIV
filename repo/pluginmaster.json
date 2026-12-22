@@ -2,18 +2,18 @@
   {
     "Author": "frigidgear",
     "Name": "VanaCoreXIV",
-    "Punchline": "Safer UI tint, GPU scaling, and ReShade controls",
-    "Description": "Dalamud control panel for FFXIV with safe UI theme restoration, graphics and upscale controls, effects path tools, and an optional ReShade bridge.",
+    "Punchline": "Stable tabs, safer upscale, and AMD FSR guidance",
+    "Description": "VanaCoreXIV 1.21.0.1 hotfix: stable tabs and window chrome, safer upscale mode, and AMD-based FSR preference guidance.",
     "InternalName": "VanaCoreXIV",
-    "AssemblyVersion": "1.21.0.0",
+    "AssemblyVersion": "1.21.0.1",
     "RepoUrl": "https://github.com/frigidgear/VanaCoreXIV",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.0/VanaCoreXIV.zip",
-    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.0/VanaCoreXIV.zip",
-    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.0/VanaCoreXIV.zip",
+    "DownloadLinkInstall": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.1/VanaCoreXIV.zip",
+    "DownloadLinkUpdate": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.1/VanaCoreXIV.zip",
+    "DownloadLinkTesting": "https://github.com/frigidgear/VanaCoreXIV/releases/download/v1.21.0.1/VanaCoreXIV.zip",
     "Tags": [ "ui", "graphics", "qol", "camera", "config", "vfx" ]
   }
 ]
